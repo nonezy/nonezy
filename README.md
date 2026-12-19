@@ -11,7 +11,6 @@ I build tools for Linux. My main project is **[NLMacro](https://github.com/nonez
 [Download NLMacro](https://github.com/nonezy/NLMacro/releases) · [English guide](https://github.com/nonezy/NLMacro/blob/main/README.en.md) · [Инструкция на русском](https://github.com/nonezy/NLMacro#readme)
 
 [![Latest release](https://img.shields.io/github/v/release/nonezy/NLMacro?color=7452ba)](https://github.com/nonezy/NLMacro/releases/latest)
-[![NLMacro AppImage downloads](https://raw.githubusercontent.com/nonezy/nonezy/main/downloads.svg)](https://github.com/nonezy/NLMacro/releases)
 [![Stars](https://img.shields.io/github/stars/nonezy/NLMacro?style=flat&color=7452ba)](https://github.com/nonezy/NLMacro/stargazers)
 
 ### More of my work
