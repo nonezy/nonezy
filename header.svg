@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="480" viewBox="0 0 1920 480"><defs>
+<radialGradient id="bg" cx=".28" cy=".11" r=".95"><stop stop-color="#392850"/><stop offset=".6" stop-color="#20172F"/><stop offset="1" stop-color="#15101E"/></radialGradient>
+<linearGradient id="ice" x2=".45" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCD0FF"/></linearGradient>
+<linearGradient id="violet" x2=".8" y2="1"><stop stop-color="#E3D0FF"/><stop offset=".47" stop-color="#C8ABFF"/><stop offset="1" stop-color="#A680FA"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#9375F8" stop-opacity=".04"/><stop offset=".45" stop-color="#C8ABFF"/><stop offset="1" stop-color="#C8ABFF" stop-opacity=".2"/></linearGradient>
+<path id="star" d="M0 -60 Q7 -8 53 0 Q7 7 0 60 Q-7 7 -53 0 Q-7 -8 0 -60Z"/>
+<g id="mark"><path fill="url(#ice)" d="M-330 174V-174H-230L-78 3V-174H28V174H-72L-224 -4V174Z"/>
+<path fill="url(#violet)" d="M61 -174H168V80H330V174H61Z"/>
+<use xlink:href="#star" transform="translate(270 -111) scale(1.21)" fill="#C8ABFF"/></g>
+</defs>
+<rect width="100%" height="100%" fill="url(#bg)"/><defs><linearGradient id="wave"><stop stop-color="#9375F8" stop-opacity=".10"/><stop offset=".45" stop-color="#C8ABFF"/><stop offset=".69" stop-color="#C8ABFF" stop-opacity=".65"/><stop offset=".76" stop-color="#C8ABFF" stop-opacity=".14"/><stop offset=".88" stop-color="#C8ABFF" stop-opacity=".14"/><stop offset="1" stop-color="#C8ABFF" stop-opacity=".60"/></linearGradient></defs><g stroke="url(#wave)" fill="none" stroke-width="2"><path opacity="0.830" d="M-50 338 C280 524 559 420 830 259 S1515 -86 1980 147"/>
+<path opacity="0.798" d="M-50 350 C280 519 559 434 830 266 S1515 -62 1980 165"/>
+<path opacity="0.766" d="M-50 362 C280 514 559 448 830 273 S1515 -38 1980 183"/>
+<path opacity="0.734" d="M-50 374 C280 509 559 462 830 280 S1515 -14 1980 201"/>
+<path opacity="0.702" d="M-50 386 C280 504 559 476 830 287 S1515 10 1980 219"/>
+<path opacity="0.670" d="M-50 398 C280 499 559 490 830 294 S1515 34 1980 237"/>
+<path opacity="0.638" d="M-50 410 C280 494 559 504 830 301 S1515 58 1980 255"/>
+<path opacity="0.606" d="M-50 422 C280 489 559 518 830 308 S1515 82 1980 273"/>
+<path opacity="0.574" d="M-50 434 C280 484 559 532 830 315 S1515 106 1980 291"/>
+<path opacity="0.542" d="M-50 446 C280 479 559 546 830 322 S1515 130 1980 309"/>
+<path opacity="0.510" d="M-50 458 C280 474 559 560 830 329 S1515 154 1980 327"/>
+<path opacity="0.478" d="M-50 470 C280 469 559 574 830 336 S1515 178 1980 345"/>
+<path opacity="0.446" d="M-50 482 C280 464 559 588 830 343 S1515 202 1980 363"/>
+<path opacity="0.414" d="M-50 494 C280 459 559 602 830 350 S1515 226 1980 381"/>
+<path opacity="0.382" d="M-50 506 C280 454 559 616 830 357 S1515 250 1980 399"/>
+<path opacity="0.350" d="M-50 518 C280 449 559 630 830 364 S1515 274 1980 417"/>
+<path opacity="0.318" d="M-50 530 C280 444 559 644 830 371 S1515 298 1980 435"/>
+<path opacity="0.286" d="M-50 542 C280 439 559 658 830 378 S1515 322 1980 453"/>
+<path opacity="0.254" d="M-50 554 C280 434 559 672 830 385 S1515 346 1980 471"/>
+<path opacity="0.222" d="M-50 566 C280 429 559 686 830 392 S1515 370 1980 489"/>
+<path opacity="0.190" d="M-50 578 C280 424 559 700 830 399 S1515 394 1980 507"/>
+<path opacity="0.158" d="M-50 590 C280 419 559 714 830 406 S1515 418 1980 525"/></g>
+<use xlink:href="#star" transform="translate(966 196) scale(0.73)" fill="#C8ABFF"/>
+<use xlink:href="#star" transform="translate(890 131) scale(0.2)" fill="white"/>
+<use xlink:href="#star" transform="translate(1070 346) scale(0.29)" fill="#C8ABFF"/>
+<use xlink:href="#star" transform="translate(680 371) scale(0.29)" fill="#C8ABFF"/>
+<use xlink:href="#star" transform="translate(1751 111) scale(0.25)" fill="#C8ABFF"/>
+<use xlink:href="#star" transform="translate(717 104) scale(0.2)" fill="#C8ABFF"/>
+
+<text x="104" y="238" font-family="Nimbus Sans" font-weight="bold" letter-spacing="-8" font-size="168" fill="url(#ice)">Nonezy</text>
+<text x="115" y="322" font-family="Adwaita Mono" letter-spacing="7" font-size="36" fill="#d6bfff">LINUX DEVELOPER</text>
+<use xlink:href="#mark" transform="translate(1540 240) scale(.63)"/></svg>
