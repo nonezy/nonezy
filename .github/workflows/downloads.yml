@@ -1,0 +1,21 @@
+name: Refresh NLMacro download badge
+on:
+  schedule:
+    - cron: '27 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  badge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/downloads.py
+      - name: Publish changed count
+        run: |
+          git diff --quiet -- downloads.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh NLMacro AppImage count" -- downloads.svg
+          git push

@@ -11,7 +11,7 @@ I build tools for Linux. My main project is **[NLMacro](https://github.com/nonez
 [Download NLMacro](https://github.com/nonezy/NLMacro/releases) · [English guide](https://github.com/nonezy/NLMacro/blob/main/README.en.md) · [Инструкция на русском](https://github.com/nonezy/NLMacro#readme)
 
 [![Latest release](https://img.shields.io/github/v/release/nonezy/NLMacro?color=7452ba)](https://github.com/nonezy/NLMacro/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/nonezy/NLMacro/total?color=37865e)](https://github.com/nonezy/NLMacro/releases)
+[![NLMacro AppImage downloads](https://raw.githubusercontent.com/nonezy/nonezy/main/downloads.svg)](https://github.com/nonezy/NLMacro/releases)
 [![Stars](https://img.shields.io/github/stars/nonezy/NLMacro?style=flat&color=7452ba)](https://github.com/nonezy/NLMacro/stargazers)
 
 ### More of my work
@@ -23,3 +23,14 @@ I build tools for Linux. My main project is **[NLMacro](https://github.com/nonez
 | [Aurum Void](https://github.com/nonezy/Aurum-Void) | Combines Galacticraft Legacy, More Planets and Galactic Research in Minecraft 1.12.2 | ZenScript |
 
 <p align="center"><img src="https://skillicons.dev/icons?i=linux,python,rust,js,git&theme=dark" alt="Linux, Python, Rust, JavaScript and Git" width="230"></p>
+
+### GitHub activity
+
+<p align="center">
+  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nonezy&show_icons=true&hide_rank=true&hide_border=true&bg_color=20172f&title_color=c8abff&icon_color=b597ff&text_color=eee6ff">
+  <img width="49%" alt="Languages by code size" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nonezy&layout=compact&hide_border=true&bg_color=20172f&title_color=c8abff&text_color=eee6ff">
+</p>
+<p align="center">
+  <img width="100%" alt="Contribution history" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nonezy&theme=tokyonight">
+  <img width="80%" alt="Contribution streaks" src="https://streak-stats.demolab.com/?user=nonezy&hide_border=true&background=20172F&ring=C8ABFF&fire=DBBCFF&currStreakLabel=C8ABFF&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=E3D0FF&dates=C9B9DE">
+</p>
